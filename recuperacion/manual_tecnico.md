@@ -12,7 +12,7 @@
 
 **Autor del libro:** Phil Knight
 
-**Repositorio de GitHub:** (Aquí pegas el enlace cuando lo subas)
+**Repositorio de GitHub:** https://github.com/tlujangomez/Recuperacion-mi-libro-favorito-/tree/main/recuperacion
 
 **Página en Vercel:** (Aquí pegas el enlace cuando la publiques)
 
